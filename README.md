@@ -1,10 +1,12 @@
-# Curso de React
+# ✅ Gerenciador de Tarefas
 
-Projeto desenvolvido durante um curso de React, com o objetivo de **aprendizado e prática** dos conceitos fundamentais da biblioteca (componentes, hooks, roteamento, tipagem com TypeScript, etc.). Não tem fins comerciais.
+Aplicação web para organizar tarefas do dia a dia, desenvolvida para praticar React e TypeScript.
 
-## Sobre o projeto
+**[Ver demonstração](https://gerenciador-de-tarefas-pearl-two.vercel.app)**
 
-É um **gerenciador de tarefas** simples, que permite:
+![Tela do Gerenciador de Tarefas](docs/tela.jpg)
+
+## Funcionalidades
 
 - Adicionar novas tarefas (título e descrição)
 - Marcar tarefas como concluídas
